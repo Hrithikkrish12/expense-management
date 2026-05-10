@@ -1,6 +1,6 @@
 # Expense Management System
 
-A full-stack web application to track personal or team expenses — built with **Java Servlets**, **JDBC**, **MySQL**, and plain **HTML/CSS/JSP**. No Spring, no Hibernate, no magic.
+A full-stack web application to track personal or team expenses — built with **Java Servlets**, **JDBC**, **MySQL**, and plain **HTML/CSS/JSP**. 
 
 ---
 
